@@ -44,6 +44,38 @@
 // }
 
 
+// function bmi() {
+//     let height = document.getElementById("height").value;
+//     let weight = document.getElementById("weight").value;
+
+//     height = height / 100;  // convert cm → meters
+
+//     let bmiValue = weight / (height * height);
+//     bmiValue = bmiValue.toFixed(2);
+
+//     let category = "";
+
+//     if (bmiValue < 18) {
+//         category = "Underweight";
+//     } 
+//     else if (bmiValue >= 18 && bmiValue <= 25) {
+//         category = "Normal weight";
+//     } 
+//     else if (bmiValue >= 25 && bmiValue <= 30) {
+//         category = "Overweight";
+//     } 
+//     else {
+//         category = "Obese";
+//     }
+
+//     console.log(category,bmiValue)
+
+//     document.getElementById("bmiresult").innerText = '${result} (${category})';
+    
+
+// }
+
+
 function bmi() {
     let height = document.getElementById("height").value;
     let weight = document.getElementById("weight").value;
@@ -68,9 +100,8 @@ function bmi() {
         category = "Obese";
     }
 
-    console.log(category,bmiValue)
+    console.log(category, bmiValue);
 
-    document.getElementById("bmiResult").innerText = '${result} (${category})';
-    
-
+    // FIXED ↓ use backticks ` `
+    document.getElementById("bmiResult").innerText = `${bmiValue} (${category})`;
 }
